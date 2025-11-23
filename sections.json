@@ -1,0 +1,22 @@
+[
+  {
+    "id": "sec-A",
+    "name": "Section A",
+    "description": "Brilliant"
+  },
+  {
+    "id": "sec-B",
+    "name": "Section B",
+    "description": "Above Average"
+  },
+  {
+    "id": "sec-C",
+    "name": "Section C",
+    "description": "Average section"
+  },
+  {
+    "id": "sec-D",
+    "name": "Section D",
+    "description": "Below Average"
+  }
+]

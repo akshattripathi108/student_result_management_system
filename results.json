@@ -1,0 +1,19 @@
+[
+  {
+    "id": "1763890876612",
+    "studentId": "1763890503608",
+    "sectionId": "sec-A",
+    "subject": "maths",
+    "marks": 98,
+    "date": "2025-11-21"
+  },
+  {
+    "id": "1763894035355",
+    "studentId": "1763894012888",
+    "sectionId": "sec-A",
+    "subject": "chemistry",
+    "marks": 88,
+    "grade": "B",
+    "date": "2025-11-22"
+  }
+]

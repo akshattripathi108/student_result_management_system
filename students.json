@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1763890503608",
+    "name": "akshat",
+    "email": "akshat@gmail.com",
+    "section": "Section A",
+    "enrollmentDate": "2025-11-11",
+    "sectionId": "sec-A"
+  },
+  {
+    "id": "1763893985242",
+    "name": "akshat",
+    "email": "akshat@gmail.com",
+    "sectionId": "sec-B",
+    "enrollmentDate": "2025-11-19"
+  },
+  {
+    "id": "1763894012888",
+    "name": "anirudh",
+    "email": "anirudh@gmail.com",
+    "sectionId": "sec-A",
+    "enrollmentDate": "2025-11-20"
+  }
+]
